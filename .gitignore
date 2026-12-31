@@ -1,0 +1,55 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ===== Du lieu (lon, co ban quyen, tai lai bang prepare_data.py) =====
+# Du lieu goc ICDAR2003 (tai rieng, khong push)
+SceneTrialTrain/
+# Do prepare_data.py tao ra (data.yaml ben trong chua duong dan tuyet doi tren may ban)
+data/
+*.zip
+*.rar
+*.7z
+anh_gia
+note/
+
+# ===== Mo hinh / trong so (nang, tao lai duoc) =====
+# Neu can chia se mo hinh, hay dung GitHub Releases hoac Git LFS thay vi commit truc tiep
+*.pt
+*.pth
+*.onnx
+*.engine
+*.torchscript
+*.npz
+
+# ===== Ket qua huan luyen va theo doi thi nghiem =====
+runs/
+samples/
+mlruns/
+mlflow.db
+*.db
+ckpt.pt
+rec_ft_log.json
+train_log.json
+demo_out.jpg
+*.log
+
+# ===== Anh mau ca nhan =====
+# Bo dong duoi day neu ban muon dua anh mau len repo
+sample.jpg
+
+# ===== Editor / he dieu hanh =====
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==== Note ======
+note_git.txt
